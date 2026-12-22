@@ -1,0 +1,20 @@
+{
+  "name": "text_chipper",
+  "package": "text-chipper",
+  "version": "1.0.0",
+  "title": "مكتبة text_chipper للغة APL",
+  "description": "مكتبة text_chipper للغة APL. كلمات عربية للغة APL تلف حزمة text_chipper.",
+  "entry": "text_chipper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "text-chipper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "text_chipper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-text_chipper"
+}
