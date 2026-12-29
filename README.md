@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة text_chipper للغة APL
 
 مكتبة text_chipper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `text_chipper`.
